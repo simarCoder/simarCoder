@@ -39,6 +39,11 @@ Backend system for managing employee records, attendance, and payroll workflows.
 - Stores employee records and documents
 
 ---
+### 🧪 Currently Building
+**LIMS (Laboratory Information Management System)**
+
+Developing a modern LIMS using **Python, Flask, PostgreSQL, HTML, CSS, and JavaScript** with a focus on patient management, sample tracking, laboratory workflows, and scalable database architecture.
+---
 
 ## 📈 Current Focus
 
