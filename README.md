@@ -1,6 +1,6 @@
 # Hi, I'm Harsimran Singh (Simar) 👋
 
-**Python Backend & Full-Stack Software Developer** · **Software Developer @ Cetec Softwares** · **BCA (2024–2027, CGPA 8.7)**
+**Python Backend & Full-Stack Software Developer** · **Ex-Software Developer @ Cetec Softwares** · **BCA (2024–2027, CGPA 8.7)**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-harsimransingh1009-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harsimransingh1009)
 [![Live LIMS App](https://img.shields.io/badge/Live%20Project-laboralims.vercel.app-0d9488?logo=vercel&logoColor=white)](https://laboralims.vercel.app)
@@ -8,9 +8,9 @@
 
 I build **production-grade Python backends, full-stack web applications, and real-time hardware-integrated desktop systems**—from cloud-hosted clinical Laboratory Information Management Systems (**React + Flask + PostgreSQL**) to TCP/IP analyzer bridges (**HL7 / ASTM E1394-97**) and biometric payroll automation (**Secureye + ReportLab + PyInstaller**).
 
-- 💼 **Currently:** Software Developer at **Cetec Softwares** (May 2026 – Present) — debugging, maintaining, and shipping healthcare software features across **Python, ASP.NET, MySQL, and SQLite**.
+- 💼 **Experience:** Software Developer at **Cetec Softwares** (May 2026 – Oct 2026) — debugged, maintained, and shipped healthcare software features across **Python, ASP.NET, MySQL, and SQLite**; since Nov 2026 building and scaling independent full-stack & LIS projects.
 - 🚀 **Production Impact:** Software actively deployed across **5 diagnostic labs, 2 hospitals, and 3 offices in Punjab, India**, alongside live cloud deployments on **Vercel + Render + Neon PostgreSQL**.
-- 🎯 **Open To:** Software Engineer / Python Backend / Full-Stack Developer **Fresher & Internship roles** (Remote, Hybrid, or Onsite across India).
+- 🎯 **Open To (Available Immediately):** Software Engineer / Python Backend / Full-Stack Developer **Fresher & Internship roles** (Remote, Hybrid, or Onsite across India).
 
 ---
 
